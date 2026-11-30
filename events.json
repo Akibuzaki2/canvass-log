@@ -1,54 +1,7 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "area": "Middleton, ID (50 mi)",
  "events": [
-  {
-   "id": "boise-fall-home-show-2026",
-   "name": "Boise Fall Home Show",
-   "type": "home_show",
-   "summary": "Fall home show for contractors, remodelers and home-product vendors at Expo Idaho",
-   "description": "Spectra Productions' fall home show in Garden City/Boise. Same organizer runs the spring Boise and Canyon County home shows (multi-show discounts available).",
-   "start": "2026-10-23",
-   "end": "2026-10-25",
-   "repeats": null,
-   "hours": "Fri 5pm-9pm; Sat 11am-6pm; Sun 11am-4pm",
-   "setup": "Load-in Thu Oct 22 12pm-6pm and Fri Oct 23 9am-2pm; load-out Sun 4pm-10pm",
-   "venue": "Expo Idaho",
-   "address": "Expo Idaho, 5610 N Glenwood St, Garden City, ID 83714",
-   "city": "Garden City",
-   "lat": 43.656623,
-   "lng": -116.273595,
-   "fee": 570,
-   "feeNote": "10x10: 1 booth $570, 2 $1,080, 3 $1,535, 4 $1,940; corner +$50. $500 deposit for fall shows. Multi-show discounts (up to 30% Canyon County Fall, 20% Boise Fall, 10% spring shows). Returning-exhibitor deadline July 1. Only ~2.5 weeks out, so ask about remaining space.",
-   "booth": "10x10; tables/chairs/carpet not stated as included; no Wi-Fi; bring 50 ft extension cord",
-   "deadline": null,
-   "attendance": null,
-   "attendanceSource": null,
-   "audience": "Homeowners planning projects (paid admission $4-$5 per FestivalNet)",
-   "leads": "yes",
-   "leadsSource": "Show built for 'contractors, builders, remodelers, interior designers, real estate professionals and home-product vendors' (boisespringhomeshow.com)",
-   "rules": "Insurance: CGL $1M per occurrence / $2M aggregate, workers' comp, employers' liability $100K, business auto $1M; Spectra listed as additional insured. No helium balloons; staff must stay inside booth (no pulling attendees from aisle); display height limits; food sampling needs health dept approval.",
-   "setting": "indoor",
-   "food": null,
-   "pros": [
-    "Audience is homeowners shopping for projects",
-    "Contractors/roofing/windows are core exhibitor categories",
-    "3-day show with Friday evening hours"
-   ],
-   "cons": [
-    "Short notice: about 2.5 weeks away",
-    "Strict insurance requirements",
-    "Competing contractors in same hall"
-   ],
-   "organizer": "Spectra Productions",
-   "contactName": null,
-   "email": "david@spectraproductions.com",
-   "phone": "208-939-6426",
-   "website": "https://spectraproductions.com/",
-   "applyUrl": "https://spectraproductions.com/exhibitor-info/",
-   "source": "http://spectraproductions.com/wp-content/uploads/2026/05/26-27-Home-Show-Information.pdf",
-   "checked": "2026-10-19"
-  },
   {
    "id": "idaho-remodeling-design-show-2027",
    "name": "Idaho Remodeling & Design Show",
@@ -93,7 +46,7 @@
    "website": "https://www.iblevents.com/remodeling-design-show",
    "applyUrl": "https://go.iblevents.com/event/6914cad7a5797a06ad71d1e5",
    "source": "https://www.iblevents.com/sites/default/files/media/2026-02/IR27_Brochure_022426.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "canyon-county-spring-home-show-2027",
@@ -139,7 +92,7 @@
    "website": "https://spectraproductions.com/",
    "applyUrl": "https://spectraproductions.com/exhibitor-info/",
    "source": "http://spectraproductions.com/wp-content/uploads/2026/04/2027-Canyon-County-Spring-Home-Show-Guide.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "boise-spring-home-show-2027",
@@ -185,7 +138,7 @@
    "website": "http://www.boisespringhomeshow.com/",
    "applyUrl": "https://spectraproductions.com/exhibitor-info/",
    "source": "http://spectraproductions.com/wp-content/uploads/2026/04/2027-Boise-Spring-Home-Show-Guide.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "boise-flower-garden-show-2027",
@@ -232,7 +185,7 @@
    "website": "https://www.iblevents.com/boise-flower-and-garden-show",
    "applyUrl": "https://go.iblevents.com/event/691de618a5797a06ad71d237",
    "source": "https://www.iblevents.com/sites/default/files/media/2026-08/FG30_Exhibitor_Brochure_new.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "caldwell-home-lifestyle-expo-spring-2027",
@@ -279,7 +232,7 @@
    "website": "https://www.nampahomeexpo.com/",
    "applyUrl": "https://www.nampahomeexpo.com/",
    "source": "https://www.nampahomeexpo.com/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "caldwell-home-lifestyle-expo-fall-2027",
@@ -325,7 +278,7 @@
    "website": "https://www.nampahomeexpo.com/",
    "applyUrl": "https://www.nampahomeexpo.com/",
    "source": "https://www.thecraftmap.com/fair/free-nampa-home-lifestyle-expo-september-2027-nampa-id",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "girls-day-out-expo-2026",
@@ -416,7 +369,7 @@
    "website": "https://www.iblevents.com/womens-lifestyle-expo",
    "applyUrl": "https://go.iblevents.com/event/691de798a5797a06ad71d24d",
    "source": "https://www.iblevents.com/sites/default/files/media/2026-02/WE3_Exhibitor_Brochure021626.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "christmas-in-july-expo-2027",
@@ -461,7 +414,7 @@
    "website": "https://www.iblevents.com/christmas-in-july",
    "applyUrl": "https://go.iblevents.com/event/69dd53847a24bed0a2e8a06e",
    "source": "https://www.iblevents.com/sites/default/files/media/2026-07/CJ2_Exhibitor_Brochure.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "boise-fall-festival-2027",
@@ -506,7 +459,7 @@
    "website": "https://www.iblevents.com/boise-fall-festival",
    "applyUrl": "https://www.iblevents.com/boise-fall-festival-exhibitor-about",
    "source": "https://www.iblevents.com/boise-fall-festival-exhibitor-about",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "idaho-sportsman-show-2027",
@@ -551,7 +504,7 @@
    "website": "https://spectraproductions.com/",
    "applyUrl": "https://spectraproductions.com/exhibitor-info/",
    "source": "http://spectraproductions.com/wp-content/uploads/2026/05/2027-Idaho-Sportsman-Show-Information.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "western-idaho-ag-expo-2027",
@@ -596,7 +549,7 @@
    "website": "https://spectraproductions.com/",
    "applyUrl": "https://spectraproductions.com/exhibitor-info/",
    "source": "http://spectraproductions.com/wp-content/uploads/2026/05/2027-Idaho-Ag-Expo-Information.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "canyon-county-christmas-show-2026",
@@ -687,7 +640,7 @@
    "website": "https://spectraproductions.com/",
    "applyUrl": "https://spectraproductions.com/exhibitor-info/",
    "source": "http://spectraproductions.com/wp-content/uploads/2026/04/2026-Boise-Christmas-Guide.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "caldwell-winter-wonderland-2026",
@@ -778,7 +731,7 @@
    "website": "https://www.canyoncountyfair.org/",
    "applyUrl": "https://www.canyoncountyfair.org/vendor-application/",
    "source": "https://www.canyoncountyfair.org/vendor-application/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "western-idaho-fair-2027",
@@ -824,7 +777,7 @@
    "website": "https://idahofair.com/",
    "applyUrl": "https://idahofair.com/vendors/",
    "source": "https://www.idahopress.com/news/local/western-idaho-fair-saw-record-turnout-in-2021/article_bbba27ff-feea-5b1d-bc31-1ab3d9ad513a.html",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "gem-boise-county-fair-2027",
@@ -869,7 +822,7 @@
    "website": "https://gemcounty.org/residents/fairgrounds/about.php",
    "applyUrl": null,
    "source": "https://festivalnet.com/fairs-festivals/Idaho/Emmett-ID",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "owyhee-county-fair-2027",
@@ -914,7 +867,7 @@
    "website": "https://owyheecounty.net/",
    "applyUrl": "https://owyheecounty.net/wp-content/uploads/2024/05/commercial-booth.pdf",
    "source": "https://owyheecounty.net/wp-content/uploads/2024/05/commercial-booth.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "emmett-cherry-festival-2027",
@@ -959,7 +912,7 @@
    "website": "https://www.emmettcherryfestival.com/",
    "applyUrl": "https://www.emmettcherryfestival.com/vendors/",
    "source": "https://www.emmettcherryfestival.com/vendors/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "meridian-dairy-days-2027",
@@ -1004,7 +957,7 @@
    "website": "https://dairydays.org/",
    "applyUrl": "https://dairydays.org/general-vendor-application/",
    "source": "https://dairydays.org/general-vendor-application/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "eagle-fun-days-2027",
@@ -1049,7 +1002,7 @@
    "website": "https://www.cityofeagle.org/498/Eagle-Fun-Days",
    "applyUrl": null,
    "source": "https://boisemom.com/event/eagle-fun-days-2/2026-06-26/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "kuna-days-2027",
@@ -1094,7 +1047,7 @@
    "website": "https://www.kunachamber.com/",
    "applyUrl": null,
    "source": "https://boisedev.com/am-story/kuna-days-returns-this-weekend-with-demo-derby-parade-fireworks-and-more/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "caldwell-night-rodeo-2027",
@@ -1139,7 +1092,7 @@
    "website": "https://www.caldwellnightrodeo.com/",
    "applyUrl": "https://caldwellnightrodeo.com/vendors/",
    "source": "https://caldwellnightrodeo.com/vendors/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "hyde-park-street-fair-2027",
@@ -1184,7 +1137,7 @@
    "website": "https://northend.org/hyde-park-street-fair/",
    "applyUrl": null,
    "source": "https://northend.org/hyde-park-street-fair/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "emmett-harvest-festival-2027",
@@ -1228,7 +1181,7 @@
    "website": null,
    "applyUrl": null,
    "source": "https://festivalnet.com/fairs-festivals/Idaho/Emmett-ID",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "middleton-4th-of-july-2027",
@@ -1273,7 +1226,7 @@
    "website": "https://www.middletonchamber.org/",
    "applyUrl": null,
    "source": "https://www.mikebrowngroup.com/local-events/2026-07-04/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "star-hometown-celebration-2027",
@@ -1317,7 +1270,7 @@
    "website": "https://www.staridaho.org/",
    "applyUrl": "https://staridaho.org/sites/default/files/fileattachments/clerk039s_office/page/4210/219_-_vendor_application_2024-11.pdf",
    "source": "https://www.mikebrowngroup.com/local-events/2026-07-04/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "caldwell-independence-day-2027",
@@ -1362,7 +1315,7 @@
    "website": null,
    "applyUrl": null,
    "source": "https://www.thecraftmap.com/fairs/idaho/caldwell",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "treasure-valley-flea-market-2026-10",
@@ -1406,7 +1359,7 @@
    "website": "https://spectraproductions.com/",
    "applyUrl": "https://spectraproductions.com/exhibitor-info/",
    "source": "http://spectraproductions.com/wp-content/uploads/2026/05/2026-2027-Flea-Market-Flyer.pdf",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "capital-city-public-market-2026",
@@ -1414,7 +1367,7 @@
    "type": "farmers_market",
    "summary": "Idaho's largest outdoor Saturday market on 8th St / The Grove Plaza downtown Boise",
    "description": "Local artisans, farmers and specialty food. Home-services firms (Bath Fitter, Renewal by Andersen) appear as market sponsors rather than vendors.",
-   "start": "2026-11-28",
+   "start": "2026-12-05",
    "end": null,
    "repeats": "Saturdays, April to December 19",
    "hours": "10am-2pm",
@@ -1451,7 +1404,7 @@
    "website": "https://www.capitalcitypublicmarket.com/",
    "applyUrl": "https://www.capitalcitypublicmarket.com/sponsor",
    "source": "https://www.capitalcitypublicmarket.com/apply",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "boise-farmers-market-2027",
@@ -1494,7 +1447,7 @@
    "website": "https://www.theboisefarmersmarket.com/",
    "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSczofOuQ2L-yRg8O7HYhfEnxl-sGBsggGTKAUFeAUrswjsUcw/viewform",
    "source": "https://www.theboisefarmersmarket.com/become-a-vendor",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "nampa-farmers-market-2026",
@@ -1538,7 +1491,7 @@
    "website": "https://www.nampafarmersmarket.com/",
    "applyUrl": "https://www.nampafarmersmarket.com/vendor-application.html",
    "source": "https://www.nampafarmersmarket.com/vendor-application.html",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "eagle-saturday-market-2027",
@@ -1581,7 +1534,7 @@
    "website": "https://www.cityofeagle.org/170/Eagle-Saturday-Market",
    "applyUrl": "https://marketspread.com/market/15966/eagle-saturday-market/",
    "source": "https://marketspread.com/market/15966/eagle-saturday-market/events/86052/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "star-farmers-market-2027",
@@ -1625,7 +1578,7 @@
    "website": "https://marketspread.com/market/33659/star-farmers-market/",
    "applyUrl": "https://marketspread.com/market/33659/star-farmers-market/",
    "source": "https://marketspread.com/market/33659/star-farmers-market/events/92802/",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "caldwell-farm-to-fork-market-2027",
@@ -1669,7 +1622,7 @@
    "website": "https://www.destinationcaldwell.com/",
    "applyUrl": null,
    "source": "https://www.destinationcaldwell.com/?p=1835",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "eagle-holiday-bazaar-2026",
@@ -1760,7 +1713,7 @@
     "Built for vintage/handmade sellers; a service booth may not be accepted",
     "Fee unknown"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "vallivue-holiday-craft-fair-2026",
@@ -1939,7 +1892,7 @@
     "Organizer and fee unknown",
     "Shoppers, not project-focused"
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "hip-holiday-craft-market-nampa-2026",
@@ -1984,7 +1937,7 @@
    "website": "https://www.eventbrite.com/e/20th-annual-hip-holiday-craft-market-tickets-2003792025890",
    "applyUrl": null,
    "source": "https://www.thecraftmap.com/fair/20th-annual-hip-holiday-craft-market-nampa-id",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "idaho-horse-expo-2027",
@@ -2031,7 +1984,7 @@
    "website": "https://idahohorsecouncil.com",
    "applyUrl": "https://form.jotform.com/262224723482051",
    "source": "https://form.jotform.com/262224723482051",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "power": "Electricity add-on, $25"
   }
  ]
